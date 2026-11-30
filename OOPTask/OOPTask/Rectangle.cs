@@ -1,7 +1,7 @@
 ﻿using System;
 
 /// <summary>
-/// Представляет прямоугольник с координатами левого верхнего угла, шириной и высотой.
+/// Прямоугольник.
 /// </summary>
 public class Rectangle
 {
@@ -11,7 +11,7 @@ public class Rectangle
     private double _height;
 
     /// <summary>
-    /// Координата X левого верхнего угла.
+    /// Координата X.
     /// </summary>
     public double X
     {
@@ -20,7 +20,7 @@ public class Rectangle
     }
 
     /// <summary>
-    /// Координата Y левого верхнего угла.
+    /// Координата Y.
     /// </summary>
     public double Y
     {
@@ -29,7 +29,7 @@ public class Rectangle
     }
 
     /// <summary>
-    /// Ширина прямоугольника. Не может быть отрицательной.
+    /// Ширина. Не может быть отрицательной.
     /// </summary>
     public double Width
     {
@@ -43,7 +43,7 @@ public class Rectangle
     }
 
     /// <summary>
-    /// Высота прямоугольника. Не может быть отрицательной.
+    /// Высота. Не может быть отрицательной.
     /// </summary>
     public double Height
     {
@@ -57,12 +57,12 @@ public class Rectangle
     }
 
     /// <summary>
-    /// Периметр прямоугольника.
+    /// Периметр.
     /// </summary>
     public double Perimeter => 2 * (Width + Height);
 
     /// <summary>
-    /// Площадь прямоугольника.
+    /// Площадь.
     /// </summary>
     public double Area => Width * Height;
 
