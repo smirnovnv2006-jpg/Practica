@@ -1,0 +1,12 @@
+D:\pract\BookimgSystem\BookimgSystem\bin\Debug\net10.0\BookimgSystem.deps.json
+D:\pract\BookimgSystem\BookimgSystem\bin\Debug\net10.0\BookimgSystem.dll
+D:\pract\BookimgSystem\BookimgSystem\bin\Debug\net10.0\BookimgSystem.pdb
+D:\pract\BookimgSystem\BookimgSystem\obj\Debug\net10.0\BookimgSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\pract\BookimgSystem\BookimgSystem\obj\Debug\net10.0\BookimgSystem.AssemblyInfoInputs.cache
+D:\pract\BookimgSystem\BookimgSystem\obj\Debug\net10.0\BookimgSystem.AssemblyInfo.cs
+D:\pract\BookimgSystem\BookimgSystem\obj\Debug\net10.0\BookimgSystem.csproj.CoreCompileInputs.cache
+D:\pract\BookimgSystem\BookimgSystem\obj\Debug\net10.0\BookimgSystem.dll
+D:\pract\BookimgSystem\BookimgSystem\obj\Debug\net10.0\refint\BookimgSystem.dll
+D:\pract\BookimgSystem\BookimgSystem\obj\Debug\net10.0\BookimgSystem.pdb
+D:\pract\BookimgSystem\BookimgSystem\obj\Debug\net10.0\ref\BookimgSystem.dll
+D:\pract\BookimgSystem\BookimgSystem\obj\Debug\net10.0\BookimgS.24ED8EA1.Up2Date
